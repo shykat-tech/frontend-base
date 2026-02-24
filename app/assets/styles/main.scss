@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: $font-opensans;
+  overflow-x: hidden;
+  background-color: #101010;
+  color: antiquewhite;
+}
+
+.noselect {
+  -webkit-touch-callout: none; /* iOS Safari */
+  -webkit-user-select: none; /* Safari */
+  -khtml-user-select: none; /* Konqueror HTML */
+  -moz-user-select: none; /* Firefox */
+  -ms-user-select: none; /* Internet Explorer/Edge */
+  user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome and Opera */
+
+  -webkit-tap-highlight-color: transparent;
+}
+
+.markdown-container {
+  margin-bottom: 4rem;
+  font-size: 14px;
+  hr {
+    margin-block: 0.75rem;
+    opacity: 0.1;
+  }
+  code {
+    background-color: #2d2d2d;
+    padding: 0.2rem 0.4rem;
+    border-radius: 4px;
+    font-size: 0.95em;
+    color: #ffdaba;
+  }
+  ol {
+    list-style: inside;
+
+    li {
+      margin-bottom: 0.5rem;
+      line-height: 1.75;
+      color: #dddddd76;
+    }
+
+    b {
+      color: #fff;
+      font-style: italic;
+      line-height: 1.75;
+    }
+  }
+
+  pre {
+    background-color: #2d2d2d;
+    padding: 1rem;
+    border-radius: 6px;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+    border: 1px solid #444;
+
+    code {
+      color: whitesmoke;
+    }
+  }
+
+  blockquote {
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid #ffdaba;
+    background-color: #1c1c1c;
+    color: #ddd;
+    border-radius: 6px;
+    font-style: italic;
+    position: relative;
+
+    p {
+      margin: 0;
+    }
+  }
+}
